@@ -1,0 +1,22 @@
+xml
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClInclude Include="CalendarCppAppForm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClCompile Include="CalendarCppApp.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{6C9C5D41-3C5F-4F69-B2BD-6357B86AEF4B}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{4D744DA7-B9BB-4D6B-AEF5-E7CE437B0241}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl</Extensions>
+    </Filter>
+  </ItemGroup>
+</Project>
